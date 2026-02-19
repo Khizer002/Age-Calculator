@@ -1,29 +1,47 @@
 <h1>Age Calculator</h1>
-This is a simple web-based Age Calculator built using Streamlit and Python. The app takes your date of birth as input and calculates your exact age in years, months, and days.
-I made this project to practice working with dates in Python and to get hands-on experience with Streamlit for building small web apps.
+
+<p>
+This is a simple web-based Age Calculator built using Streamlit and Python. 
+The app takes your date of birth as input and calculates your exact age in 
+years, months, and days.
+</p>
+
+<p>
+I made this project to practice working with dates in Python and to get 
+hands-on experience with Streamlit for building small web apps.
+</p>
 
 <h3>Features</h3>
-User-friendly date picker input
-Accurate age calculation using relativedelta
-Instant result display
-Clean and minimal interface
-
+<ol>
+  <li>User-friendly date picker input</li>
+  <li>Accurate age calculation using relativedelta</li>
+  <li>Instant result display</li>
+  <li>Clean and minimal interface</li>
+</ol>
 
 <h3>Tech Stack</h3>
-Python
-Streamlit
-datetime
-python-dateutil
-
+<ul>
+  <li>Python</li>
+  <li>Streamlit</li>
+  <li>datetime</li>
+  <li>python-dateutil</li>
+</ul>
 
 <h3>How to Run</h3>
-Clone this repository
-Install the required packages:
-pip install streamlit python-dateutil
+<ol>
+  <li>Clone this repository</li>
+  <li>Install the required packages:</li>
+</ol>
 
+<pre><code>pip install streamlit python-dateutil</code></pre>
 
 <h3>Run the app:</h3>
-streamlit run app.py
+
+<pre><code>streamlit run app.py</code></pre>
 
 <h2>Why This Project?</h2>
-This is a beginner-friendly project that demonstrates how to handle dates properly in Python and build a small interactive web app with Streamlit.
+
+<p>
+This is a beginner-friendly project that demonstrates how to handle dates 
+properly in Python and build a small interactive web app with Streamlit.
+</p>
